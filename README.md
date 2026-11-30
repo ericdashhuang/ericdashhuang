@@ -14,16 +14,16 @@ I study Computer Engineering at the University of Waterloo.<br />I love meeting 
 <!--START_SECTION:waka-->
 
 ```ocaml
-Total Time: 163 hrs 30 mins
+Total Time: 163 hrs 49 mins
 
-Python       98 hrs 22 mins        ███████████████░░░░░░░░░░   60.17 %
-Cpp          20 hrs 8 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.32 %
-Html         10 hrs 30 mins        █▓░░░░░░░░░░░░░░░░░░░░░░░   06.42 %
-CSS          9 hrs 58 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   06.10 %
-Markdown     8 hrs 20 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.10 %
+Python       98 hrs 22 mins        ███████████████░░░░░░░░░░   60.05 %
+C++          20 hrs 15 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.36 %
+Html         10 hrs 30 mins        █▓░░░░░░░░░░░░░░░░░░░░░░░   06.41 %
+CSS          9 hrs 58 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   06.09 %
+Markdown     8 hrs 32 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.21 %
 Javascript   5 hrs 0 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.06 %
-Typescript   5 hrs 0 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.06 %
-C            4 hrs 58 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.04 %
+Typescript   5 hrs 0 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.05 %
+C            4 hrs 58 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.03 %
 Lua          0 hrs 35 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.35 %
 Arduino      0 hrs 17 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 %
 ```
