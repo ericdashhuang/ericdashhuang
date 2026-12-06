@@ -17,7 +17,7 @@ I study Computer Engineering at the University of Waterloo.<br />I love meeting 
 Total Time: 173 hrs 13 mins
 
 Python       98 hrs 22 mins        ██████████████▒░░░░░░░░░░   56.79 %
-C++          26 hrs 42 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.41 %
+Cpp          26 hrs 42 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.41 %
 Html         10 hrs 30 mins        █▓░░░░░░░░░░░░░░░░░░░░░░░   06.06 %
 CSS          9 hrs 58 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.76 %
 Markdown     9 hrs 51 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.69 %
